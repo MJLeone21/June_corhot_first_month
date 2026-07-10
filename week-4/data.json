@@ -1,0 +1,171 @@
+﻿{
+  "serviceCenter": "Oyera Auto Bay",
+  "address": "1234 Motorway Drive, Auto District, Nairobi",
+  "phone": "+254-700-123456",
+  "email": "info@oyeraautobay.co.ke",
+  "openingHours": {
+    "monday": "08:00-18:00",
+    "tuesday": "08:00-18:00",
+    "wednesday": "08:00-18:00",
+    "thursday": "08:00-18:00",
+    "friday": "08:00-18:00",
+    "saturday": "09:00-16:00",
+    "sunday": "Closed"
+  },
+  "bays": [
+    {
+      "bayId": "A1",
+      "name": "General Maintenance Bay",
+      "type": "General Service",
+      "status": "available",
+      "currentVehicle": null
+    },
+    {
+      "bayId": "A2",
+      "name": "Engine Diagnostics Bay",
+      "type": "Diagnostics",
+      "status": "occupied",
+      "currentVehicle": {
+        "plate": "KAA 123A",
+        "make": "Toyota",
+        "model": "Corolla",
+        "service": "Engine tune-up"
+      }
+    },
+    {
+      "bayId": "B1",
+      "name": "Brake & Suspension Bay",
+      "type": "Brake Service",
+      "status": "available",
+      "currentVehicle": null
+    },
+    {
+      "bayId": "B2",
+      "name": "Tyre & Alignment Bay",
+      "type": "Tyre Service",
+      "status": "occupied",
+      "currentVehicle": {
+        "plate": "KBB 456B",
+        "make": "Nissan",
+        "model": "X-Trail",
+        "service": "Wheel alignment"
+      }
+    },
+    {
+      "bayId": "C1",
+      "name": "Premium Service Bay",
+      "type": "Full Service",
+      "status": "available",
+      "currentVehicle": null
+    }
+  ],
+  "services": [
+    {
+      "id": 1,
+      "name": "Oil Change",
+      "durationMinutes": 45,
+      "priceKes": 2500,
+      "labourChargeKes": 1200
+    },
+    {
+      "id": 2,
+      "name": "Engine Diagnostics",
+      "durationMinutes": 60,
+      "priceKes": 3500,
+      "labourChargeKes": 1800
+    },
+    {
+      "id": 3,
+      "name": "Brake Pad Replacement",
+      "durationMinutes": 90,
+      "priceKes": 4200,
+      "labourChargeKes": 1600
+    },
+    {
+      "id": 4,
+      "name": "Wheel Alignment",
+      "durationMinutes": 50,
+      "priceKes": 3200,
+      "labourChargeKes": 1200
+    },
+    {
+      "id": 5,
+      "name": "Full Service",
+      "durationMinutes": 180,
+      "priceKes": 8500,
+      "labourChargeKes": 3200
+    }
+  ],
+  "cars": [
+    {
+      "id": 1,
+      "plate": "KAA 123A",
+      "owner": "Henry Mwai",
+      "make": "Toyota",
+      "model": "Corolla",
+      "year": 2018,
+      "photoUrl": "https://via.placeholder.com/600x400?text=KAA+123A",
+      "serviceId": 1,
+      "status": "waiting",
+      "bayId": "A1",
+      "notes": "Scheduled for oil change and filter replacement"
+    },
+    {
+      "id": 2,
+      "plate": "KBB 456B",
+      "owner": "Grace Njeri",
+      "make": "Nissan",
+      "model": "X-Trail",
+      "year": 2020,
+      "photoUrl": "https://via.placeholder.com/600x400?text=KBB+456B",
+      "serviceId": 4,
+      "status": "in service",
+      "bayId": "B2",
+      "notes": "Wheel alignment after tyre replacement"
+    },
+    {
+      "id": 3,
+      "plate": "KCC 789C",
+      "owner": "Paul Kamau",
+      "make": "Mercedes",
+      "model": "C200",
+      "year": 2016,
+      "photoUrl": "https://via.placeholder.com/600x400?text=KCC+789C",
+      "serviceId": 3,
+      "status": "queued",
+      "bayId": "B1",
+      "notes": "Brake pads replacement for front axle"
+    },
+    {
+      "id": 4,
+      "plate": "KDD 234D",
+      "owner": "Lucy Otieno",
+      "make": "Honda",
+      "model": "CR-V",
+      "year": 2019,
+      "photoUrl": "https://via.placeholder.com/600x400?text=KDD+234D",
+      "serviceId": 2,
+      "status": "in service",
+      "bayId": "A2",
+      "notes": "Engine diagnostics and fault tracing"
+    }
+  ],
+  "technicians": [
+    {
+      "name": "James Otieno",
+      "specialty": "Engine Systems",
+      "experienceYears": 8
+    },
+    {
+      "name": "Mercy Wanjiru",
+      "specialty": "Brake & Suspension",
+      "experienceYears": 6
+    },
+    {
+      "name": "David Kimani",
+      "specialty": "Tyre & Alignment",
+      "experienceYears": 5
+    }
+  ],
+  "notes": "Oyera Auto Bay handles routine maintenance, diagnostics, brake work, tyre services, and premium full-service packages. Each service includes a labour charge component."
+}
